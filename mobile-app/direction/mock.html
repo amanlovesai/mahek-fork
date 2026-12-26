@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mahek look mock-ups</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 390px; height: 844px; overflow: hidden; background: #fff; }
+.ph { position: relative; width: 390px; height: 844px; overflow: hidden; display: flex; flex-direction: column; }
+.sb { height: 44px; flex: none; display: flex; justify-content: space-between; align-items: center; padding: 0 26px 0 30px; font: 600 15px/1 -apple-system, "DM Sans", sans-serif; }
+.sb i { width: 24px; height: 11px; border: 1.5px solid currentColor; border-radius: 3px; position: relative; }
+.sb i::after { content: ""; position: absolute; inset: 1.5px; background: currentColor; border-radius: 1px; }
+.body { flex: 1; min-height: 0; overflow: hidden; position: relative; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.r { display: flex; align-items: center; }
+.sp { justify-content: space-between; }
+
+/* ---------- A: Editorial ---------- */
+.A { font: 400 11px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif; color: #000; letter-spacing: .04em; text-transform: uppercase; }
+.A svg { stroke-width: 1.1; width: 20px; height: 20px; }
+.A .tabs { height: 74px; flex: none; padding: 0 30px 22px; background: #fff; }
+.A .tabs b { font-weight: 400; font-size: 11px; border-bottom: 0; position: relative; }
+.A .tabs .on::after { content: ""; position: absolute; left: 50%; bottom: -9px; width: 3px; height: 3px; background: #000; border-radius: 50%; margin-left: -1.5px; }
+.A .word { position: absolute; left: -20px; right: -20px; bottom: 2px; font: 500 92px/.8 "Bodoni Moda", serif; letter-spacing: -.015em; color: #fff; text-transform: uppercase; text-align: center; transform: scaleY(1.7); transform-origin: bottom; white-space: nowrap; }
+.A .nav { position: absolute; top: 14px; left: 24px; right: 24px; color: #fff; gap: 18px; font-size: 11px; }
+.A .nav b { font-weight: 700; }
+.A .bar { height: 48px; padding: 0 20px; flex: none; }
+.A .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 14px; padding: 0 16px; }
+.A .g2 > div { min-width: 0; }
+.A .g2 .im { height: 232px; background: #f2f2f2; position: relative; }
+.A .g2 .im::after { content: "+"; position: absolute; left: 10px; bottom: 6px; font-size: 14px; color: #fff; }
+.A .cap { margin-top: 9px; font-size: 10.5px; }
+.A .btn { border: 1px solid #000; height: 40px; display: grid; place-items: center; font-size: 11px; }
+.A .blk { background: #000; color: #fff; }
+.A .tag { background: #000; color: #fff; padding: 2px 6px; display: inline-block; }
+.A hr { border: 0; border-top: 1px solid #000; }
+
+/* ---------- B: Boutique ---------- */
+.B { font: 400 14px/1.35 "Barlow", sans-serif; color: #4a2c2a; background: #fbf8f4; }
+.B h1, .B h2, .B .cd { font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .01em; }
+.B .tabs { height: 84px; flex: none; padding: 8px 14px 26px; background: #fff; border-top: 1px solid #efe7de; font-size: 11.5px; }
+.B .tabs div { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #4a2c2a; }
+.B .tabs .on { color: #8a1c3c; font-weight: 600; }
+.B .card { border-radius: 10px; overflow: hidden; position: relative; background: #efe7de; }
+.B .pill { background: #6b2737; color: #fff; border-radius: 8px; height: 52px; display: grid; place-items: center; font: 600 17px "Barlow Condensed", sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+.B .chip { background: #efe7de; border-radius: 8px; padding: 7px 13px; font-size: 13.5px; white-space: nowrap; }
+.B .chip.on { background: #6b2737; color: #fff; }
+.B .ht { position: absolute; right: 8px; bottom: 8px; width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,.85); display: grid; place-items: center; }
+.B .ht svg { width: 17px; height: 17px; }
+.B .eb { font: 500 11px "Barlow Condensed", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #8c7468; }
+.B .sz { width: 44px; height: 44px; border-radius: 50%; background: #efe7de; display: grid; place-items: center; font-size: 12.5px; font-weight: 500; }
+.B .sz.on { background: #6b2737; color: #fff; }
+
+/* ---------- C: Bazaar ---------- */
+.C { font: 400 12.5px/1.3 "DM Sans", sans-serif; color: #111; background: #f4f4f4; }
+.C .tabs { height: 78px; flex: none; padding: 6px 10px 24px; background: #fff; border-top: 1px solid #e6e6e6; font-size: 11px; }
+.C .tabs div { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; color: #555; }
+.C .tabs .on { color: #111; font-weight: 700; }
+.C .srch { flex: 1; height: 36px; border: 1.5px solid #111; border-radius: 4px; padding: 0 4px 0 10px; color: #777; font-size: 13px; }
+.C .srch span { background: #111; color: #fff; width: 38px; height: 28px; border-radius: 3px; display: grid; place-items: center; }
+.C .srch svg { width: 17px; height: 17px; }
+.C .pk { color: #c2185b; font-weight: 700; }
+.C .off { border: 1px solid #c2185b; color: #c2185b; font-size: 10.5px; padding: 0 3px; border-radius: 2px; font-weight: 500; }
+.C .pc { background: #fff; border-radius: 4px; overflow: hidden; }
+.C .lab { background: #111; color: #fff; text-align: center; font-weight: 700; font-size: 11.5px; padding: 5px 0; }
+.C .fc { border: 1px solid #ddd; background: #fff; border-radius: 3px; padding: 5px 9px; font-size: 12px; white-space: nowrap; }
+.C .gn { color: #1a8a4a; font-size: 11px; }
+.C .bx { border: 1px solid #ccc; border-radius: 3px; padding: 7px 14px; font-size: 13px; }
+.C .bx.on { background: #111; color: #fff; border-color: #111; }
+.C .yl { background: #fff4d6; color: #8a5a00; font-size: 11.5px; padding: 6px 10px; }
+</style>
+</head>
+<body>
+<div id="o"></div>
+<script>
+const im = k => `../img/${k}.jpg`;
+const I = {
+  home: '<path d="M3.5 11 12 4l8.5 7v9h-17z"/>', search: '<circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/>',
+  bag: '<path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.500a3 3 0 0 1 6 0V8"/>', user: '<circle cx="12" cy="8" r="3.600"/><path d="M4.500 20c1-3.600 4-5.400 7.500-5.400s6.500 1.800 7.500 5.400"/>',
+  heart: '<path d="M12 20s-7.500-4.400-7.500-10A4.300 4.300 0 0 1 12 7.600 4.300 4.300 0 0 1 19.500 10c0 5.600-7.500 10-7.500 10Z"/>',
+  back: '<path d="M20 12H5m6-6-6 6 6 6"/>', x: '<path d="M5 5l14 14M19 5 5 19"/>', mark: '<path d="M7 4h10v16l-5-4-5 4z"/>', share: '<path d="M12 15V4m-4 4 4-4 4 4M5 13v7h14v-7"/>',
+  shop: '<path d="M4 6h10M4 12h7M4 18h10"/><circle cx="17" cy="14" r="3.500"/><path d="m19.500 16.500 2.500 2.500"/>', cart: '<path d="M3 5h3l2 11h10l2-8H7"/><circle cx="9.500" cy="19.500" r="1.200"/><circle cx="17" cy="19.500" r="1.200"/>',
+  grid: '<rect x="4" y="4" width="6.500" height="6.500"/><rect x="13.500" y="4" width="6.500" height="6.500"/><rect x="4" y="13.500" width="6.500" height="6.500"/><rect x="13.500" y="13.500" width="6.500" height="6.500"/>',
+  star: '<path d="m12 4 2.300 5 5.400.600-4 3.700 1.100 5.300L12 16l-4.800 2.600 1.100-5.300-4-3.700 5.400-.600z"/>', filt: '<path d="M4 7h16M7 12h10M10 17h4"/>', store: '<path d="M4 9l1.500-5h13L20 9M5 9v11h14V9M4 9h16"/>',
+};
+const ic = n => `<svg viewBox="0 0 24 24">${I[n]}</svg>`;
+const sb = (c = "") => `<div class="sb" style="${c}"><span>9:41</span><i></i></div>`;
+const rs = n => "₹" + n.toLocaleString("en-IN");
+const L = [["l1a", "Rani Pink Bridal Lehenga", 48500, 56000, "Raw silk"], ["l5a", "Peacock Blue Bridal Lehenga", 45000, 52000, "Velvet"], ["l2a", "Red and Gold Bridal Lehenga", 42000, 0, "Net"], ["l3a", "Lilac Thread Work Lehenga", 28500, 32000, "Net"]];
+
+const S = {
+  // ================= A =================
+  A_home: () => `<div class="ph A" style="background:#000">${sb("position:absolute;top:0;left:0;right:0;z-index:3;color:#fff")}
+    <div class="body"><img src="${im("hero1")}" style="object-position:50% 12%"><div class="r nav" style="top:58px"><b>New</b><span>Sarees</span><span>Lehengas</span><span>Bridal</span><span>Poshak</span></div><div class="word">Mahek</div></div>
+    <div class="r sp tabs"><b class="on">${ic("home")}</b><b>Menu</b>${ic("search")}<b>Account</b>${ic("bag")}</div></div>`,
+  A_list: () => `<div class="ph A">${sb()}<div class="r sp bar">${ic("back")}<div class="r" style="gap:20px"><span>View 2</span><span>Filters</span></div></div>
+    <div class="body"><div style="padding:6px 16px 18px;font-size:11px">Bridal lehengas</div><div class="g2">${L.map(p => `<div><div class="im"><img src="${im(p[0])}"></div><div class="r sp cap"><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${p[1]}</span>${ic("mark").replace("<svg", '<svg style="width:13px;height:13px"')}</div><div style="margin-top:3px">${rs(p[2])}</div></div>`).join("")}</div></div>
+    <div class="r sp tabs" style="padding-top:14px">${ic("home")}${ic("search")}<b class="on">Menu</b>${ic("bag")}${ic("user")}</div></div>`,
+  A_product: () => `<div class="ph A">${sb()}<div class="r sp bar">${ic("x")}<div class="r" style="gap:20px">${ic("mark")}${ic("share")}${ic("bag")}</div></div>
+    <div class="body" style="padding:0 8px"><div style="height:536px"><img src="${im("l1b")}"></div>
+      <div style="padding:14px 8px 0"><div style="font-size:10px">New</div><div style="margin:5px 0 4px;font-size:12px">Rani pink bridal lehenga</div><div><s style="margin-right:8px">${rs(56000)}</s><span class="tag">-13% ${rs(48500)}</span></div>
+      <div class="btn" style="margin-top:16px">Add</div>
+      <div class="r" style="gap:6px;margin-top:14px;justify-content:flex-end">${["l1a", "l1c", "l1d", "l1e"].map(k => `<div style="width:26px;height:36px"><img src="${im(k)}"></div>`).join("")}</div></div></div></div>`,
+  A_bag: () => `<div class="ph A">${sb()}<div class="r sp bar">${ic("x")}<span></span></div>
+    <div class="body" style="padding:8px 20px"><div class="r" style="gap:22px;font-size:12px"><b>Shopping bag | 1 |</b><span>Favourites</span></div>
+      <div class="r" style="gap:22px;margin-top:38px;align-items:flex-start"><div style="width:138px;height:184px;flex:none"><img src="${im("l1a")}"></div><div><div style="font-size:10px">Few left</div><div style="margin:6px 0 14px;font-size:12px">Rani pink bridal lehenga</div><div>M | Rani pink</div><div style="margin:8px 0 18px"><span class="tag">${rs(48500)}</span></div><div class="r" style="gap:22px;font-size:13px"><span>−</span><span>1</span><span>+</span></div><div style="margin-top:20px">Delete</div></div></div>
+      <div class="r sp" style="margin-top:54px"><span>Delivery in India</span><span>Free</span></div><hr style="margin:16px 0;border-color:#ddd"><div style="text-transform:none;letter-spacing:.01em;color:#555;font-size:12px;line-height:1.5">No returns or exchange. No cash on delivery.</div></div>
+    <div style="padding:0 20px 34px"><div class="r sp" style="margin-bottom:14px;font-size:12px"><span>Total</span><span>${rs(48500)}</span></div><div class="btn blk" style="height:44px">Continue (1)</div></div></div>`,
+
+  // ================= B =================
+  B_home: () => `<div class="ph B">${sb()}<div class="body"><div class="r sp" style="padding:8px 20px 14px"><div><h1 style="font-size:26px;line-height:1">Namaste, Asha</h1><div class="eb" style="margin-top:3px;color:#a47c2c;letter-spacing:.16em">Mahek Sarees · Indore</div></div>${ic("search")}</div>
+      <div class="card" style="height:430px;border-radius:0"><img src="${im("hero1")}" style="object-position:50% 10%"><div style="position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(40,15,18,.86))"></div>
+        <div style="position:absolute;left:20px;right:20px;bottom:22px;color:#fff"><h2 style="font-size:27px">The bridal edit</h2><div class="r sp" style="gap:14px;margin-top:4px"><span style="font-size:15px;line-height:1.3">Lehengas made for your big day, picked by our Indore shop</span><span class="chip" style="background:#fff;color:#6b2737;font:600 14px 'Barlow Condensed';letter-spacing:.08em;text-transform:uppercase;padding:11px 14px">Shop now</span></div></div></div>
+      <div class="cd" style="padding:22px 20px 12px;font-size:15px;letter-spacing:.04em">Shop by</div>
+      <div class="r" style="gap:10px;padding:0 20px;align-items:flex-start">${[["s1a", "Sarees"], ["l3a", "Lehengas"]].map(c => `<div style="flex:1"><div class="card" style="height:200px"><img src="${im(c[0])}"></div><div style="margin-top:7px;font-weight:500">${c[1]}</div></div>`).join("")}</div></div>
+    ${Btabs(0)}</div>`,
+  B_list: () => `<div class="ph B">${sb()}<div class="body"><div class="r sp" style="padding:8px 20px 12px">${ic("back")}${ic("search")}</div>
+      <div class="r" style="gap:8px;padding:0 20px"><span class="chip">All lehengas</span><span class="chip on">Bridal</span><span class="chip">Sangeet</span><span class="chip">Festive</span></div>
+      <h1 style="font-size:30px;padding:20px 20px 12px">Bridal lehengas</h1>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px 10px;padding:0 20px">${L.map((p, i) => `<div><div class="card" style="height:226px"><img src="${im(p[0])}"><span class="ht">${ic("heart")}</span>${i === 0 ? '<span class="chip on" style="position:absolute;left:8px;top:8px;font-size:12px;padding:4px 9px">New</span>' : ""}</div><div class="eb" style="margin-top:9px">${p[4]}</div><div style="font-size:15px">${p[1].replace(" Bridal Lehenga", "")}</div><div style="font-weight:600;margin-top:1px">${rs(p[2])}</div></div>`).join("")}</div>
+      <div class="r" style="position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:#6b2737;color:#fff;border-radius:8px;font:600 16px 'Barlow Condensed';letter-spacing:.06em;text-transform:uppercase"><span class="r" style="gap:8px;padding:12px 16px">Filter ${ic("filt")}</span><span style="width:1px;height:22px;background:rgba(255,255,255,.4)"></span><span style="padding:12px 16px">Sort ⇅</span></div></div>
+    ${Btabs(1)}</div>`,
+  B_product: () => `<div class="ph B">${sb()}<div class="body"><div class="r sp" style="padding:8px 20px 10px">${ic("back")}<h1 style="font-size:21px;flex:1;margin-left:14px">Rani pink lehenga</h1>${ic("share")}</div>
+      <div style="height:330px;position:relative"><img src="${im("l1b")}" style="object-position:50% 8%"><span class="ht" style="width:40px;height:40px;right:14px;bottom:14px">${ic("heart")}</span><div class="r" style="position:absolute;left:0;right:0;bottom:12px;justify-content:center;gap:6px">${[1, 0, 0, 0, 0].map(o => `<i style="width:7px;height:7px;border-radius:50%;border:1px solid #fff;background:${o ? "#fff" : "transparent"}"></i>`).join("")}</div></div>
+      <div style="padding:16px 20px 0"><div class="eb">Bridal · raw silk</div><h2 style="font-size:24px;margin-top:2px">Rani pink bridal lehenga</h2><div style="font-size:17px;font-weight:600;margin-top:4px">${rs(48500)} <s style="font-weight:400;color:#8c7468;font-size:14px;margin-left:6px">${rs(56000)}</s></div>
+        <div class="r sp" style="margin:18px 0 10px"><span style="font-size:15px">Size</span><u style="font-size:13px">Size guide</u></div><div class="r" style="gap:8px">${["S", "M", "L", "XL", "XXL"].map(s => `<span class="sz ${s === "M" ? "on" : ""}">${s}</span>`).join("")}</div>
+        <p style="margin-top:16px;font-size:14px;color:#6d5a52;line-height:1.45">Zardozi and sequin handwork on raw silk, with a net dupatta. No returns or exchange, so check the size guide.</p></div></div>
+    <div style="padding:10px 20px 12px;background:#fbf8f4"><div class="pill">Add to bag</div></div>${Btabs(1)}</div>`,
+  B_bag: () => `<div class="ph B">${sb()}<div class="body"><h1 style="text-align:center;font-size:25px;padding:12px 0 4px">My bag <span style="background:#6b2737;color:#fff;border-radius:50%;font-size:14px;padding:2px 8px;vertical-align:3px">1</span></h1>
+      <div style="text-align:center;font-size:15px;margin-bottom:18px">You get free delivery across India.</div>
+      <div class="r" style="margin:0 20px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 12px rgba(74,44,42,.08);align-items:stretch"><div style="width:124px;height:166px;flex:none"><img src="${im("l1a")}"></div><div style="padding:14px;flex:1"><span class="chip on" style="font-size:12px;padding:3px 8px;background:#8a1c3c">13% off</span><div class="eb" style="margin-top:10px">Bridal lehenga</div><div style="font-size:16px">Rani pink</div><div style="font-size:13px;color:#8c7468;margin-top:4px">M · Raw silk</div><div class="r sp" style="margin-top:14px"><span style="border:1px solid #cbb9ad;border-radius:4px;padding:3px 10px">1 ⌄</span><span><s style="color:#a8958b;margin-right:6px">${rs(56000)}</s><b style="color:#8a1c3c">${rs(48500)}</b></span></div></div></div>
+      <div style="margin:18px 20px 0;background:#efe7de;border-radius:10px;padding:14px 16px;font-size:13.5px;line-height:1.45"><div class="cd" style="font-size:14px;letter-spacing:.06em;margin-bottom:4px">Before you pay</div>No returns or exchange. No cash on delivery. We deliver only in India.</div>
+      <div style="position:absolute;left:20px;right:20px;bottom:14px"><div class="r sp" style="font-size:18px;margin-bottom:4px"><span>Total</span><b>${rs(48500)}</b></div><div style="font-size:12.5px;color:#8c7468;margin-bottom:12px">Price includes all taxes</div><div class="pill">Checkout</div></div></div>
+    ${Btabs(2)}</div>`,
+
+  // ================= C =================
+  C_home: () => `<div class="ph C">${sb("background:#fff")}<div class="body"><div style="background:#fff;padding:4px 12px 0"><div class="r" style="gap:10px"><div style="width:34px;height:34px;flex:none"><img src="../img/logo.png" style="object-fit:contain"></div><div class="r sp srch"><span style="all:unset">bridal lehenga</span><span>${ic("search")}</span></div>${ic("heart")}</div>
+        <div class="r" style="gap:18px;font-size:14px;padding:12px 2px 9px;white-space:nowrap"><b style="border-bottom:2px solid #111;padding-bottom:3px">All</b><span>Sarees</span><span>Lehengas</span><span>Bridal</span><span>Poshak</span><span>Suits</span><span>Blouses</span></div></div>
+      <div style="height:150px;position:relative;background:#7a0f3a"><img src="${im("l1d")}" style="width:46%;margin-left:auto;object-position:50% 20%"><div style="position:absolute;left:16px;top:22px;color:#fff"><div style="font-size:12px;letter-spacing:.12em">WEDDING SEASON</div><div style="font:700 30px/1.05 'DM Sans';margin:4px 0 10px">Up to 15% off<br>bridal lehengas</div><span style="background:#ffd54a;color:#111;font-weight:700;padding:5px 12px;border-radius:2px">SHOP NOW</span></div></div>
+      <div class="r" style="gap:6px;padding:8px;background:#fff">${[["l1a", "Wedding"], ["l4b", "Sangeet"], ["l6a", "Festive"], ["su3", "Everyday"]].map(o => `<div style="flex:1"><div style="height:98px"><img src="${im(o[0])}"></div><div class="lab">${o[1]}</div></div>`).join("")}</div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px 4px;padding:12px 8px;background:#fff;margin-top:6px;text-align:center;font-size:11.5px">${[["s1a", "Sarees"], ["s2a", "Banarasi"], ["l3a", "Lehengas"], ["l1a", "Bridal"], ["r2a", "Poshak"], ["suits", "Suits"], ["su2", "Kurtas"], ["b1a", "Blouses"]].map(c => `<div><div style="width:62px;height:62px;border-radius:20px;overflow:hidden;margin:0 auto 5px"><img src="${im(c[0])}"></div>${c[1]}</div>`).join("")}</div>
+      <div class="r" style="gap:6px;padding:6px 6px 0">${L.slice(0, 2).map(p => `<div class="pc" style="flex:1"><div style="height:120px"><img src="${im(p[0])}"></div></div>`).join("")}</div></div>
+    ${Ctabs(0)}</div>`,
+  C_list: () => `<div class="ph C">${sb("background:#fff")}<div class="body"><div style="background:#fff;padding:4px 12px 10px"><div class="r" style="gap:10px">${ic("back")}<div class="r sp srch"><span style="all:unset;color:#111">bridal lehenga</span><span>${ic("search")}</span></div>${ic("heart")}</div>
+        <div class="r" style="gap:14px;margin-top:12px">${[["l1c", "Zardozi"], ["l5a", "Velvet"], ["l3b", "Thread work"], ["l4a", "Sequin"], ["l2a", "Net"]].map(c => `<div style="text-align:center;font-size:11.5px"><div style="width:56px;height:56px;border-radius:50%;overflow:hidden;margin-bottom:4px"><img src="${im(c[0])}"></div>${c[1]}</div>`).join("")}</div></div>
+      <div class="r sp" style="background:#fff;padding:9px 12px;margin-top:6px;font-size:13px"><b>Recommend ⌄</b><span>Most popular</span><span>Price ⇅</span><span class="r" style="gap:4px">Filter ${ic("filt").replace("<svg", '<svg style="width:15px;height:15px"')}</span></div>
+      <div class="r" style="gap:6px;padding:8px 6px;background:#fff"><span class="fc">Size ⌄</span><span class="fc">Colour ⌄</span><span class="fc">Fabric ⌄</span><span class="fc">Occasion ⌄</span></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px">${L.map((p, i) => `<div class="pc"><div style="height:${i < 2 ? 236 : 150}px;position:relative"><img src="${im(p[0])}">${i === 0 ? '<span style="position:absolute;left:0;top:8px;background:#c2185b;color:#fff;font-size:10.5px;font-weight:700;padding:2px 6px">BESTSELLER</span>' : ""}</div><div style="padding:7px 8px 9px"><div style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${p[1]}</div><div class="gn" style="margin:3px 0">Free delivery · ${p[4]}</div><div class="r sp"><span><span class="pk" style="font-size:16px">${rs(p[2])}</span> ${p[3] ? `<span class="off">-${Math.round((1 - p[2] / p[3]) * 100)}%</span>` : ""}</span>${ic("cart").replace("<svg", '<svg style="width:19px;height:19px"')}</div></div></div>`).join("")}</div></div>
+    ${Ctabs(1)}</div>`,
+  C_product: () => `<div class="ph C" style="background:#fff">${sb()}<div class="body"><div class="r" style="gap:10px;padding:2px 12px 8px">${ic("back")}<div class="r sp srch" style="border-width:1px;border-color:#bbb"><span style="all:unset">lehenga</span>${ic("search")}</div>${ic("cart")}${ic("share")}</div>
+      <div style="height:352px;position:relative"><img src="${im("l1b")}" style="object-position:50% 8%"><span style="position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;padding:2px 8px;border-radius:10px">1/5</span></div>
+      <div style="padding:10px 12px 0"><div class="r" style="gap:8px"><span class="pk" style="font-size:24px">${rs(48500)}</span><span class="off" style="background:#c2185b;color:#fff;font-size:12px;padding:1px 5px">-13%</span><s style="color:#888">${rs(56000)}</s></div>
+        <div class="r" style="gap:6px;margin:8px 0"><span class="yl">Free delivery in India</span><span class="yl">Pay by UPI or card</span></div>
+        <div style="font-size:14px;font-weight:500">Rani Pink Bridal Lehenga, Raw Silk with Zardozi Handwork</div>
+        <div style="margin:12px 0 7px;font-size:13px"><b>Colour:</b> Rani pink</div><div class="r" style="gap:6px">${["l1a", "l5a", "l2a"].map((k, i) => `<div style="width:46px;height:58px;border:${i ? "1px solid #ddd" : "2px solid #111"};padding:1px"><img src="${im(k)}"></div>`).join("")}</div>
+        <div class="r sp" style="margin:12px 0 7px;font-size:13px"><b>Size</b><span style="color:#555">Size guide ›</span></div><div class="r" style="gap:6px">${["S", "M", "L", "XL", "XXL"].map(s => `<span class="bx ${s === "M" ? "on" : ""}">${s}</span>`).join("")}</div>
+        <div style="background:#f4f4f4;margin-top:9px;padding:7px 10px;font-size:11.5px;color:#444">Bust 36 in, Waist 30 in, Length 42 in</div>
+        <div style="margin-top:10px;font-size:12.500px;color:#444">⊘ No returns or exchange &nbsp;·&nbsp; No cash on delivery</div></div></div>
+    <div class="r" style="gap:16px;padding:8px 12px 30px;border-top:1px solid #e6e6e6;background:#fff">${ic("store")}${ic("heart")}<div style="flex:1;background:#111;color:#fff;height:44px;display:grid;place-items:center;font-weight:700;font-size:15px;border-radius:2px">Add to Cart</div></div></div>`,
+  C_bag: () => `<div class="ph C">${sb("background:#fff")}<div class="body"><div class="r sp" style="background:#fff;padding:6px 14px 12px">${ic("back")}<b style="font-size:17px">Cart (1)</b><span style="font-size:13px">Wishlist</span></div>
+      <div class="yl" style="text-align:center">You get free delivery on this order</div>
+      <div class="r" style="background:#fff;padding:14px 12px;gap:10px;align-items:flex-start"><span style="width:18px;height:18px;border-radius:50%;background:#c2185b;color:#fff;display:grid;place-items:center;font-size:11px;margin-top:44px;flex:none">✓</span><div style="width:92px;height:118px;flex:none;border-radius:3px;overflow:hidden"><img src="${im("l1a")}"></div>
+        <div style="flex:1;min-width:0"><div style="font-size:13.500px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Rani Pink Bridal Lehenga, Raw Silk</div><span class="fc" style="display:inline-block;margin:7px 0;background:#f4f4f4;border:0">Rani pink, M ⌄</span><div class="gn">Free delivery · No returns</div><div class="r sp" style="margin-top:8px"><span><span class="pk" style="font-size:17px">${rs(48500)}</span> <s style="color:#888;font-size:12px">${rs(56000)}</s></span><span class="r" style="border:1px solid #ddd;border-radius:3px"><span style="padding:4px 10px">−</span><b style="padding:4px 8px">1</b><span style="padding:4px 10px">+</span></span></div></div></div>
+      <div style="background:#fff;margin-top:6px;padding:14px 14px;font-size:13.500px"><div class="r sp" style="margin-bottom:10px"><span>Price</span><span>${rs(56000)}</span></div><div class="r sp pk" style="margin-bottom:10px;font-weight:400"><span>Discount</span><span>− ${rs(7500)}</span></div><div class="r sp" style="margin-bottom:12px"><span>Delivery</span><span class="gn" style="font-size:13px">Free</span></div><div class="r sp" style="border-top:1px solid #eee;padding-top:12px;font-size:15px"><b>Total</b><b>${rs(48500)}</b></div></div>
+      <div style="background:#fff;margin-top:6px;padding:12px 14px;color:#555;line-height:1.5">⊘ No returns or exchange. No cash on delivery. Delivery in India only.</div>
+      <div style="padding:14px 8px 4px;font-size:14px;font-weight:700">You may also like</div><div class="r" style="gap:6px;padding:0 6px">${L.slice(1, 4).map(p => `<div class="pc" style="flex:1"><div style="height:128px"><img src="${im(p[0])}"></div></div>`).join("")}</div></div>
+    <div class="r sp" style="padding:10px 12px 30px;background:#fff;border-top:1px solid #e6e6e6"><div><div style="font-size:11.500px;color:#c2185b">Saved ${rs(7500)}</div><b style="font-size:19px">${rs(48500)}</b></div><div style="background:#c2185b;color:#fff;height:46px;padding:0 38px;display:grid;place-items:center;font-weight:700;font-size:15px;border-radius:3px">Checkout (1)</div></div></div>`,
+};
+function Btabs(on) { return `<div class="r tabs">${[["home", "Home"], ["shop", "Shop"], ["bag", "Bag"], ["heart", "Wishlist"], ["user", "Account"]].map((t, i) => `<div class="${i === on ? "on" : ""}">${ic(t[0])}${t[1]}</div>`).join("")}</div>`; }
+function Ctabs(on) { return `<div class="r tabs">${[["home", "Shop"], ["shop", "Category"], ["star", "New"], ["cart", "Cart"], ["user", "Me"]].map((t, i) => `<div class="${i === on ? "on" : ""}">${ic(t[0])}${t[1]}</div>`).join("")}</div>`; }
+document.getElementById("o").innerHTML = S[new URLSearchParams(location.search).get("s") || "A_home"]();
+</script>
+</body>
+</html>

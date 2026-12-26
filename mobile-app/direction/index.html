@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahek app UI direction</title>
+<meta name="claude:search" content="Three possible looks for the Mahek Sarees shopping app, called Editorial, Boutique and Bazaar. Each look shows four Mahek phone screens beside the real shopping app screens from Mobbin that it follows, such as ZARA, SKIMS, SHEIN and UNIQLO. A dark mood board page for choosing a UI design direction.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout idea: a dark pin-board. Each look is one band: the Mahek screens large, the Mobbin screens they follow smaller underneath. */
+  --board: #121110; --panel: #1c1a18; --line: #302c28; --text: #f3efe9; --soft: #a9a198; --mark: #e5b84b;
+  --body: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--board); color: var(--text); font: 400 16px/1.5 var(--body); }
+main { max-width: 1180px; margin: 0 auto; padding: 28px 0 56px; }
+.intro, section > *:not(.row) { padding-left: 20px; padding-right: 20px; }
+h1 { font-size: 30px; line-height: 1.15; margin: 0 0 10px; font-weight: 700; text-wrap: balance; }
+.intro p { color: var(--soft); margin: 0 0 16px; max-width: 62ch; }
+.jump { display: flex; gap: 8px; flex-wrap: wrap; }
+.jump a { color: var(--text); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 500; }
+.jump b { color: var(--mark); margin-right: 6px; }
+section { border-top: 1px solid var(--line); margin-top: 34px; padding-top: 28px; }
+section header { display: flex; gap: 14px; align-items: center; margin-bottom: 12px; }
+.k { width: 46px; height: 46px; border-radius: 50%; background: var(--mark); color: #1a1408; display: grid; place-items: center; font-weight: 700; font-size: 22px; flex: none; }
+h2 { margin: 0; font-size: 26px; line-height: 1.1; }
+.f { margin: 2px 0 0; color: var(--mark); font-size: 14px; font-weight: 500; }
+.d { margin: 0 0 10px; max-width: 62ch; }
+ul { margin: 0; color: var(--soft); font-size: 15px; display: grid; gap: 4px; padding-left: 38px !important; max-width: 64ch; }
+h3 { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--soft); margin: 26px 0 12px; font-weight: 700; }
+.row { display: flex; gap: 12px; overflow-x: auto; padding: 0 20px 6px; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.row > * { flex: none; scroll-snap-align: start; scroll-margin-left: 20px; margin: 0; }
+.row img { display: block; width: 100%; border-radius: 14px; border: 1px solid var(--line); background: var(--panel); }
+.big figure { width: min(68vw, 270px); }
+figcaption, .ref span { display: block; font-size: 13px; color: var(--soft); margin-top: 8px; }
+.ref { width: min(42vw, 180px); color: inherit; text-decoration: none; }
+.ref span::after { content: " ↗"; color: var(--mark); }
+.note { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; margin: 0 20px; padding: 16px 18px !important; color: var(--soft); font-size: 15px; max-width: 70ch; }
+.note b { color: var(--text); }
+a:focus-visible { outline: 2px solid var(--mark); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+<div class="intro"><h1>Mahek app: which look should we build?</h1>
+<p>Three looks, each taken from real shopping apps on Mobbin. For every look you see four Mahek screens first, then the Mobbin screens they follow. Swipe each row sideways. Tell me A, B or C, or mix them, and I will build the whole app that way.</p>
+<nav class="jump" aria-label="Looks"><a href="#look-a"><b>A</b>Editorial</a><a href="#look-b"><b>B</b>Boutique</a><a href="#look-c"><b>C</b>Bazaar</a></nav></div>
+<section id="look-a"><header><span class="k">A</span><div><h2>Editorial</h2><p class="f">Follows ZARA</p></div></header>
+<p class="d">The photo is the whole screen. Almost no colour, small capital letters, thin lines.</p><ul><li>Feels like a fashion magazine, the most premium of the three</li><li>Needs strong, clean photos for every piece</li><li>Quiet about offers and discounts</li></ul>
+<h3>Mahek in this look</h3><div class="row big"><figure><img src="shots/A_home.jpg" alt="Mahek Home screen in the Editorial look" loading="lazy"><figcaption>Home</figcaption></figure><figure><img src="shots/A_list.jpg" alt="Mahek Product list screen in the Editorial look" loading="lazy"><figcaption>Product list</figcaption></figure><figure><img src="shots/A_product.jpg" alt="Mahek Product screen in the Editorial look" loading="lazy"><figcaption>Product</figcaption></figure><figure><img src="shots/A_bag.jpg" alt="Mahek Bag screen in the Editorial look" loading="lazy"><figcaption>Bag</figcaption></figure></div>
+<h3>The Mobbin screens it follows</h3><div class="row"><a class="ref" href="https://mobbin.com/screens/f2f06caa-7d62-4169-a2df-8032eabc15a6" target="_blank" rel="noopener"><img src="refs/za_home.jpg" alt="ZARA · Home screen on Mobbin" loading="lazy"><span>ZARA · Home</span></a><a class="ref" href="https://mobbin.com/flows/97c2e4b7-b78c-4273-8431-a88285f092b7" target="_blank" rel="noopener"><img src="refs/za_menu.jpg" alt="ZARA · Menu screen on Mobbin" loading="lazy"><span>ZARA · Menu</span></a><a class="ref" href="https://mobbin.com/screens/302c77f6-6e02-4c11-9858-1c597c21b1f8" target="_blank" rel="noopener"><img src="refs/za_list.jpg" alt="ZARA · Product list screen on Mobbin" loading="lazy"><span>ZARA · Product list</span></a><a class="ref" href="https://mobbin.com/flows/2e59581e-11be-43c0-bc5d-21ec679c248c" target="_blank" rel="noopener"><img src="refs/za_pdp.jpg" alt="ZARA · Product screen on Mobbin" loading="lazy"><span>ZARA · Product</span></a><a class="ref" href="https://mobbin.com/screens/11bc68af-6bcd-4c35-a4b9-30d33fece4cb" target="_blank" rel="noopener"><img src="refs/za_bag.jpg" alt="ZARA · Bag screen on Mobbin" loading="lazy"><span>ZARA · Bag</span></a><a class="ref" href="https://mobbin.com/flows/ea177016-48c0-4447-beca-da749b112e6a" target="_blank" rel="noopener"><img src="refs/za_pay.jpg" alt="ZARA · Payment screen on Mobbin" loading="lazy"><span>ZARA · Payment</span></a><a class="ref" href="https://mobbin.com/flows/ea177016-48c0-4447-beca-da749b112e6a" target="_blank" rel="noopener"><img src="refs/za_done.jpg" alt="ZARA · Order placed screen on Mobbin" loading="lazy"><span>ZARA · Order placed</span></a></div></section><section id="look-b"><header><span class="k">B</span><div><h2>Boutique</h2><p class="f">Follows SKIMS</p></div></header>
+<p class="d">Warm paper tones with a deep wine colour. Bold headings, rounded photo cards, one big button per screen.</p><ul><li>Feels like a personal boutique, premium but friendly</li><li>Easy for a first time shopper, every button has a label</li><li>Works with the photos you already have</li></ul>
+<h3>Mahek in this look</h3><div class="row big"><figure><img src="shots/B_home.jpg" alt="Mahek Home screen in the Boutique look" loading="lazy"><figcaption>Home</figcaption></figure><figure><img src="shots/B_list.jpg" alt="Mahek Product list screen in the Boutique look" loading="lazy"><figcaption>Product list</figcaption></figure><figure><img src="shots/B_product.jpg" alt="Mahek Product screen in the Boutique look" loading="lazy"><figcaption>Product</figcaption></figure><figure><img src="shots/B_bag.jpg" alt="Mahek Bag screen in the Boutique look" loading="lazy"><figcaption>Bag</figcaption></figure></div>
+<h3>The Mobbin screens it follows</h3><div class="row"><a class="ref" href="https://mobbin.com/screens/9d2c675a-f61d-4b13-809e-1aaf843d730c" target="_blank" rel="noopener"><img src="refs/sk_home.jpg" alt="SKIMS · Home screen on Mobbin" loading="lazy"><span>SKIMS · Home</span></a><a class="ref" href="https://mobbin.com/flows/ecf9bbf8-9020-495e-bb31-95c717daf1b0" target="_blank" rel="noopener"><img src="refs/sk_shopby.jpg" alt="SKIMS · Shop by screen on Mobbin" loading="lazy"><span>SKIMS · Shop by</span></a><a class="ref" href="https://mobbin.com/screens/75ed7f17-ab97-4a85-bb01-963571b39529" target="_blank" rel="noopener"><img src="refs/sk_shop.jpg" alt="SKIMS · Shop screen on Mobbin" loading="lazy"><span>SKIMS · Shop</span></a><a class="ref" href="https://mobbin.com/screens/80a0f3fd-8228-43ad-8316-a4e28bcb9a9f" target="_blank" rel="noopener"><img src="refs/sk_list.jpg" alt="SKIMS · Product list screen on Mobbin" loading="lazy"><span>SKIMS · Product list</span></a><a class="ref" href="https://mobbin.com/flows/d31b0e5b-cd63-4f75-9aa0-f24df5d27cc4" target="_blank" rel="noopener"><img src="refs/sk_pdp.jpg" alt="SKIMS · Product screen on Mobbin" loading="lazy"><span>SKIMS · Product</span></a><a class="ref" href="https://mobbin.com/flows/8b42e88a-5bf3-4ee3-8a4c-295eec6f4cb4" target="_blank" rel="noopener"><img src="refs/sk_bag.jpg" alt="SKIMS · Bag screen on Mobbin" loading="lazy"><span>SKIMS · Bag</span></a><a class="ref" href="https://mobbin.com/flows/8b42e88a-5bf3-4ee3-8a4c-295eec6f4cb4" target="_blank" rel="noopener"><img src="refs/sk_pay.jpg" alt="SKIMS · Checkout screen on Mobbin" loading="lazy"><span>SKIMS · Checkout</span></a></div></section><section id="look-c"><header><span class="k">C</span><div><h2>Bazaar</h2><p class="f">Follows SHEIN and UNIQLO</p></div></header>
+<p class="d">Search on top, many categories and offers on one screen, prices and discounts in bright pink.</p><ul><li>Feels like the big shopping apps people in India already use</li><li>Shows the most pieces and offers per screen</li><li>Looks less premium, and looks thin until the catalogue is large</li></ul>
+<h3>Mahek in this look</h3><div class="row big"><figure><img src="shots/C_home.jpg" alt="Mahek Home screen in the Bazaar look" loading="lazy"><figcaption>Home</figcaption></figure><figure><img src="shots/C_list.jpg" alt="Mahek Product list screen in the Bazaar look" loading="lazy"><figcaption>Product list</figcaption></figure><figure><img src="shots/C_product.jpg" alt="Mahek Product screen in the Bazaar look" loading="lazy"><figcaption>Product</figcaption></figure><figure><img src="shots/C_bag.jpg" alt="Mahek Bag screen in the Bazaar look" loading="lazy"><figcaption>Bag</figcaption></figure></div>
+<h3>The Mobbin screens it follows</h3><div class="row"><a class="ref" href="https://mobbin.com/screens/a32eae16-c84a-42af-b485-72fd189d5bf3" target="_blank" rel="noopener"><img src="refs/sh_home.jpg" alt="SHEIN · Home screen on Mobbin" loading="lazy"><span>SHEIN · Home</span></a><a class="ref" href="https://mobbin.com/flows/f6547de0-3894-42f3-b5e1-c1ae256fb62c" target="_blank" rel="noopener"><img src="refs/sh_cat.jpg" alt="SHEIN · Categories screen on Mobbin" loading="lazy"><span>SHEIN · Categories</span></a><a class="ref" href="https://mobbin.com/flows/f6547de0-3894-42f3-b5e1-c1ae256fb62c" target="_blank" rel="noopener"><img src="refs/sh_list.jpg" alt="SHEIN · Product list screen on Mobbin" loading="lazy"><span>SHEIN · Product list</span></a><a class="ref" href="https://mobbin.com/screens/32358426-3a60-4d75-8154-755be9b693c3" target="_blank" rel="noopener"><img src="refs/un_list.jpg" alt="UNIQLO · Product list screen on Mobbin" loading="lazy"><span>UNIQLO · Product list</span></a><a class="ref" href="https://mobbin.com/flows/4bc1f1fa-e51c-4e53-8fc3-8716df67a65e" target="_blank" rel="noopener"><img src="refs/sh_pdp.jpg" alt="SHEIN · Product screen on Mobbin" loading="lazy"><span>SHEIN · Product</span></a><a class="ref" href="https://mobbin.com/screens/d71259b2-3093-4343-a929-0f7a3815575c" target="_blank" rel="noopener"><img src="refs/un_pdp.jpg" alt="UNIQLO · Product screen on Mobbin" loading="lazy"><span>UNIQLO · Product</span></a><a class="ref" href="https://mobbin.com/flows/eb032d4e-ff47-496f-b6cf-21445a79b997" target="_blank" rel="noopener"><img src="refs/tt_cart.jpg" alt="TikTok Shop · Cart screen on Mobbin" loading="lazy"><span>TikTok Shop · Cart</span></a></div></section>
+<section id="same"><header><div><h2>The same in every look</h2></div></header>
+<p class="d">Order tracking follows these three apps: one clear status line with four steps, then the address and the pieces.</p>
+<div class="row" style="padding-top:8px"><a class="ref" href="https://mobbin.com/screens/b9d82708-122d-4794-8ff8-007ef08f9970" target="_blank" rel="noopener"><img src="refs/tr_un.jpg" alt="UNIQLO · Order status screen on Mobbin" loading="lazy"><span>UNIQLO · Order status</span></a><a class="ref" href="https://mobbin.com/screens/87b96417-0f9f-454f-8c7b-d590f45da1a0" target="_blank" rel="noopener"><img src="refs/tr_cb.jpg" alt="Crate & Barrel · Order screen on Mobbin" loading="lazy"><span>Crate & Barrel · Order</span></a><a class="ref" href="https://mobbin.com/screens/5270f39b-2ebf-4604-8c38-f9cac2c7800d" target="_blank" rel="noopener"><img src="refs/tr_am.jpg" alt="Amazon · Order screen on Mobbin" loading="lazy"><span>Amazon · Order</span></a></div>
+<p class="note" style="margin-top:22px"><b>Shown on the product, bag and checkout screens in every look:</b> delivery only in India, no returns, no exchange, no cash on delivery.</p>
+<p class="note" style="margin-top:12px"><b>About the Mobbin screens.</b> They are small previews, because Mobbin's full size images cannot be loaded here. Tap one to open it on Mobbin. Mobbin has no Indian ethnic wear app, and Myntra is not on it, so the references are global fashion apps. Product names and prices in the Mahek screens are placeholders.</p>
+</section>
+</main>
+</body>
+</html>
